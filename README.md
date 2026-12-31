@@ -1,5 +1,14 @@
 # Telkomplain (Peduli Kampus)
 
+## Kontributor
+
+| No | Nama | NIM | Kelas |
+| :--- | :--- | :--- | :--- |
+| 1 | Faiz Agit Zahiri | 103072400123 | IF 04-04 |
+| 2 | Rizky Yusuf Maulana | 103072400054 | IF 04-04 |
+| 3 | Naufal Luthfi Muzakki | 103072400137 | IF 04-04 |
+| 4 | Nur Ro'yul Amin | 103072400159 | IF 04-04 |
+
 Repository tugas mata kuliah **Implementasi dan Perancangan Perangkat Lunak (IPPL)**.
 
 Telkomplain adalah aplikasi web pengaduan dan layanan kampus berbasis **Laravel 13** yang membantu mahasiswa melaporkan kendala fasilitas, teknologi informasi, kebersihan, keamanan, akademik, maupun kasus khusus secara terstruktur dan transparan.
